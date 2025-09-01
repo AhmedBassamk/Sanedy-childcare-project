@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sandy childcare</title>
+    <link rel="stylesheet" href="../output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css"
+        integrity="sha512-pmAAV1X4Nh5jA9m+jcvwJXFQvCBi3T17aZ1KWkqXr7g/O2YMvO8rfaa5ETWDuBvRq6fbDjlw4jHL44jNTScaKg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hamburgers/1.1.3/hamburgers.min.css" />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#FFF5F3]">
+  <header class="bg-[#ffffffaf] fixed top-0 left-0 right-0 z-50 py-3 transition-all duration-500 ease-in-out">
+        <div class="container mx-auto flex justify-between items-center gap-5">
+            <a href="index.html" class="logo hidden md:inline-block">
+                <img src="../assets/images/Group 6.svg" alt="logo" />
+            </a>
+            <div class="links hidden md:flex justify-between items-center gap-5">
+                <a href="index.html">Home</a>
+                <a href="aboutUs.html">About Us</a>
+                <button class="group flex justify-between items-center gap-2 relative">
+                    Programs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-chevron-down-icon lucide-chevron-down">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                    <div
+                        class="dropdown absolute top-10 left-0 flex flex-col items-start gap-5 bg-white p-4 rounded-lg shadow-lg w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out">
+                        <a href="" class="hover:text-blue-600 transition-colors">Toddlers</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Preschool</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Pre-K</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">After School Care</a>
+                    </div>
+                </button>
+                <a href="schedule.html">Schedule</a>
+                <a href="blog.html">Blog</a>
+                <a href="calender.html">Calendar</a>
+                <a href="careers.html">Careers</a>
+                <a href="contactUs.html">Contact</a>
+                <a href="scheduleTour.html" class="scedu bg-[#F89283] text-white px-4 py-2 rounded-md shadow">Schedule a Tour</a>
+            </div>
+            <div class="flex justify-end items-center md:hidden gap-5">
+                <button class="hamburger hamburger--slider menu" type="button">
+                    <img src="../assets/images/rename/burger-list-menu-navigation-svgrepo-com 1.png" class="w-10 h-10" alt="">
+                </button>
+            </div>
+            <div data-target="menu"
+                class="hidden fixed right-0 top-[84px] bottom-0 bg-white md:hidden flex-col justify-start gap-1 w-1/2 md:w-1/3">
+                <a href="index.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Home</a>
+                <a href="aboutUs.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">About
+                    Us</a>
+                <button
+                    class="group text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black flex justify-between items-center gap-2 relative">
+                    Programs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-chevron-down-icon lucide-chevron-down">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                    <div
+                        class="dropdown absolute top-10 left-0 flex flex-col items-start gap-5 bg-white p-4 rounded-lg shadow-lg w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out">
+                        <a href="" class="hover:text-blue-600 transition-colors">Toddlers</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Preschool</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Pre-K</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">After School Care</a>
+                    </div>
+                </button>
+                <a href="schedule.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Schedule</a>
+                <a href="blog.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Blog</a>
+                <a href="calender.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Calendar</a>
+                <a href="careers.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Careers</a>
+                <a href="contactUs.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Contact</a>
+                <a href="scheduleTour.html" class="bg-[#F89283] text-white px-4 py-2 rounded-md shadow">Schedule a Tour</a>
+           
+            </div>
+             <a href="index.html" class="logo inline-block md:hidden">
+                <img src="../assets/images/Group 6.svg" alt="logo" />
+            </a>
+            <div class="md:hidden inline-block"></div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-5">
+                <div data-aos="fade-down" class="left pl-[3rem] w-full md:w-1/2">
+                    <img src="../assets/images/Group 233.svg" alt="" />
+                    <h1 class="text-4xl font-bold my-4">
+                        <span class="after:bg-[#9ACA90] px-2 test inline-block">Strong Support.</span>
+                        <span class="text-black"> Gentle Care.</span>
+                    </h1>
+                    <p class="font-light mt-5">
+                        A loving bilingual environment where your
+                        <span class="font-bold">child</span> grows with confidence,
+                        kindness, and curiosity. Nurturing little minds in both Arabic and
+                        English through play, learning, and connection.
+                    </p>
+                    <button class="bg-[#9ACA90] rounded px-7 py-3 shadow text-white mt-4">
+                        Enroll now
+                    </button>
+                </div>
+                <div data-aos="fade-up" class="right w-full md:w-1/2">
+                    <img src="../assets/images/Group 338.png" class="hidden md:inline-block" alt="" />
+                    <img src="../assets/images/rename/Group 311.png" class="inline-block md:hidden w-full px-5" alt="" />
+                </div>
+            </div>
+        </section>
+        <section class="OurMission&Vision relative my-14">
+            <img src="../assets/images/Vector 3.svg" alt="" class="vector_ absolute -top-36 left-0" />
+
+            <div data-aos="zoom-in" class="flex flex-col md:flex-row justify-center items-center md:justify-between md:items-start gap-5 container mx-auto">
+                <h1 class="hidden md:inline-block font-bold  w-full md:w-1/5 text-[36px] text-center md:text-start">
+                    Our <span class="text-[#F89283]">Mission</span><br />
+                    & <span class="text-[#F89283]">Vision</span>
+                </h1>
+                <h1 class="md:hidden w-full md:w-1/5 text-[36px] text-center md:text-start">
+                    Our <span class="text-[#F89283]">Mission</span>
+                    & <span class="text-[#F89283]">Vision</span>
+                </h1>
+
+                <p class="w-full md:w-4/5 text-[21px]">
+                    At Sanedy Childcare, our mission is to provide a safe, loving, and
+                    inclusive early learning environment where children are empowered to
+                    grow emotionally, socially, and intellectually through play,
+                    exploration, and an immersivestrong exposure toin both the Arabic
+                    and English languages. We are committed to nurturing confident,
+                    curious and compassionate and ambitious learners who feel
+                    confidentseen, supported, and ready for the world ahead.
+                </p>
+            </div>
+            <div class="OurMissionCards flex flex-col md:flex-row justify-between items-center gap-5 container mx-auto mt-12">
+                <div data-aos="zoom-in"
+                    class="card w-full md:w-1/3 rounded-t-md bg-white relative after:absolute after:h-2 after:w-full after:rounded-3xl after:bottom-0 after:left-0 after:right-0 after:bg-[#9ACA90]">
+                    <img src="../assets/images/Rectangle 14.png" class="rounded-md w-full" alt="" />
+                    <p class="text-center pt-6 pb-14 px-3">
+                        <span class="font-bold">Our vision</span> is to be a trusted
+                        preschool where families feel a deep sense of cultural belonging
+                        and community, and where every child has the opportunity to
+                        thrive.
+                    </p>
+                </div>
+                <div data-aos="zoom-in"
+                    class="card w-full md:w-1/3 rounded-t-md bg-white relative after:absolute after:h-2 after:w-full after:rounded-3xl after:bottom-0 after:left-0 after:right-0 after:bg-[#9ACA90]">
+                    <img src="../assets/images/Rectangle 15.png" class="rounded-md w-full" alt="" />
+                    <p class="text-center pt-6 pb-14 px-3">
+                        <span class="font-bold">Our vision</span> is to be a trusted
+                        preschool where families feel a deep sense of cultural belonging
+                        and community, and where every child has the opportunity to
+                        thrive.
+                    </p>
+                </div>
+                <div data-aos="zoom-in"
+                    class="card w-full md:w-1/3 rounded-t-md bg-white relative after:absolute after:h-2 after:w-full after:rounded-3xl after:bottom-0 after:left-0 after:right-0 after:bg-[#9ACA90]">
+                    <img src="../assets/images/Rectangle 16.png" class="rounded-md w-full" alt="" />
+                    <p class="text-center pt-6 pb-14 px-3">
+                        <span class="font-bold">Our vision</span> is to be a trusted
+                        preschool where families feel a deep sense of cultural belonging
+                        and community, and where every child has the opportunity to
+                        thrive.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="OurPrograms container mx-auto my-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">WHAT WE OFFER</p>
+            <h2 class="text-3xl md:text-4xl text-center mt-3 font-semibold">
+                Discover Our Programs
+            </h2>
+            <div class="OurProgramsCards grid grid-cols-1 md:grid-cols-2 gap-5 my-10">
+                <div data-aos="zoom-in"
+                    class="card bg-[#f893836e] rounded-md py-5 px-5 text-center flex flex-col justify-center items-center">
+                    <h2 class="text-2xl font-bold">Toddlers (2–3 Years Old)</h2>
+                    <p class="font-bold my-2 text-sm">
+                        Nurturing little explorers with gentle structure and joyful
+                        discovery.
+                    </p>
+                    <p class="text-sm">
+                        Our toddler program supports curious little learners with a
+                        balance of routine and freedom. Through guided play, sensory
+                        activities, and bilingual storytelling, toddlers build early
+                        social-emotional skills and a growing sense.
+                        <a href="" class="text-[#2F96DD]">see more</a>
+                    </p>
+                    <img src="../assets/images/10376858-removebg-preview 1.png" class="mt-2" alt="" />
+                </div>
+                <div data-aos="zoom-in"
+                    class="card bg-[#E2ECDF] rounded-md py-5 px-5 text-center flex flex-col justify-center items-center">
+                    <h2 class="text-2xl font-bold">Preschool (3-4 years old)</h2>
+                    <p class="font-bold my-2 text-sm">
+                        Nurturing little explorers with gentle structure and joyful
+                        discovery.
+                    </p>
+                    <p class="text-sm">
+                        In our preschool classroom, children continue to grow socially,
+                        emotionally, and cognitively through meaningful play and
+                        interactive learning. Our bilingual approach helps children
+                        strengthen communication skills in Arabic .
+                        <a href="" class="text-[#2F96DD]">see more</a>
+                    </p>
+                    <img src="../assets/images/10376858-removebg-preview 1 (1).png" class="mt-2" alt="" />
+                </div>
+                <div data-aos="zoom-in"
+                    class="card bg-[#E2ECDF] rounded-md py-5 px-5 text-center flex flex-col justify-center items-center">
+                    <h2 class="text-2xl font-bold">Pre-K (4-5 years old)</h2>
+                    <p class="font-bold my-2 text-sm">
+                        Preparing bright minds for school success with confidence and
+                        leadership.
+                    </p>
+                    <p class="text-sm">
+                        Our Pre-K program prepares children for kindergarten with a strong
+                        emphasis on school readiness, leadership, and bilingual fluency.
+                        Children build early reading, writing, math and science skills
+                        through engaging projects and hands-on
+                        <a href="" class="text-[#2F96DD]">see more</a>
+                    </p>
+                    <img src="../assets/images/10376858-removebg-preview 1 (2).png" class="mt-2" alt="" />
+                </div>
+                <div data-aos="zoom-in"
+                    class="card bg-[#f893836e] rounded-md py-5 px-5 text-center flex flex-col justify-center items-center">
+                    <h2 class="text-2xl font-bold">
+                        After School Care (5-15 years old)
+                    </h2>
+                    <p class="font-bold my-2 text-sm">
+                        A safe and inspiring space for older children to relax, connect,
+                        and grow.
+                    </p>
+                    <p class="text-sm">
+                        At Sanedy, our care doesn’t end when the school day does. Our
+                        After School Program provides a safe, supportive, and enriching
+                        environment for children ages 5 to 15. We understand the needs of
+                        working families and are here to offer.
+                        <a href="" class="text-[#2F96DD]">see more</a>
+                    </p>
+                    <img src="../assets/images/10376858-removebg-preview 1 (3).png" class="mt-2" alt="" />
+                </div>
+            </div>
+        </section>
+        <section class="aboutUs container mx-auto my-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">About Us</p>
+            <h2 class="text-4xl text-center mt-3 font-semibold">Why Senedy?</h2>
+            <div class="flex flex-col md:flex-row justify-between items-start gap-4 my-10">
+                <img src="../assets/images/Rectangle 18.png" class="hidden md:inline-block md:w-1/2" data-aos="zoom-in" alt="" />
+                <div data-aos="zoom-in-down" class="lists w-full md:w-1/2">
+                    <p class="text-center md:text-start">At Sanedy Childcare, our name reflects our purpose.</p>
+                    <div
+                        class="list flex justify-start items-center gap-5 bg-white py-8 md:py-2 px-3 relative after:absolute after:h-full after:w-2 after:bg-[#9ACA90] after:right-0 after:top-0 after:bottom-0 after:rounded-br-md after:rounded-tr-md my-3">
+                        <span class="text-7xl relative bottom-5 text-[#F89283]">.</span>
+                        <p>
+                            Sanedy is an Arabic word that means “my support” or “the one I
+                            lean on.” It captures the heart of what we do.
+                        </p>
+                    </div>
+                    <div
+                        class="list flex justify-start items-center gap-5 bg-white py-8 md:py-2 px-3 relative after:absolute after:h-full after:w-2 after:bg-[#9ACA90] after:right-0 after:top-0 after:bottom-0 after:rounded-br-md after:rounded-tr-md my-3">
+                        <span class="text-7xl relative bottom-5 text-[#F89283]">.</span>
+                        <p>
+                            Sanedy is an Arabic word that means “my support” or “the one I
+                            lean on.” It captures the heart of what we do.
+                        </p>
+                    </div>
+                    <div
+                        class="list flex justify-start items-center gap-5 bg-white py-8 md:py-2 px-3 relative after:absolute after:h-full after:w-2 after:bg-[#9ACA90] after:right-0 after:top-0 after:bottom-0 after:rounded-br-md after:rounded-tr-md my-3">
+                        <span class="text-7xl relative bottom-5 text-[#F89283]">.</span>
+                        <p>
+                            Sanedy is an Arabic word that means “my support” or “the one I
+                            lean on.” It captures the heart of what we do.
+                        </p>
+                    </div>
+                    <div
+                        class="list flex justify-start items-center gap-5 bg-white py-8 md:py-2 px-3 relative after:absolute after:h-full after:w-2 after:bg-[#9ACA90] after:right-0 after:top-0 after:bottom-0 after:rounded-br-md after:rounded-tr-md my-3">
+                        <span class="text-7xl relative bottom-5 text-[#F89283]">.</span>
+                        <p>
+                            Sanedy is an Arabic word that means “my support” or “the one I
+                            lean on.” It captures the heart of what we do.
+                        </p>
+                    </div>
+                    <a href="scheduleTour.html" class="bg-[#F89283] text-white px-4 py-2 block w-fit mt-1 rounded-md shadow">Schedule a
+                        Tour</a>
+                </div>
+            </div>
+        </section>
+        <section class="schedule container mx-auto my-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">DAILY SCHEDULE</p>
+            <h2 class="text-4xl text-center mt-3 font-semibold">
+                Daily Life at Sanedy
+            </h2>
+            <div data-aos="zoom-in-down" class="relative flex flex-col-reverse md:flex-row justify-between items-center gap-5 my-10">
+                <img src="../assets/images/Group 49.png" class="hidden md:inline-block w-[489px]" alt="" />
+                <img src="../assets/images/rename/Group 49.png" class="inline-block md:hidden w-full md:w-[489px]" alt="" />
+                <div class="hidden md:inline-block absolute p-6 bg-[#F89283] w-full max-w-full md:w-[822px] right-0 rounded-md bottom-1/3">
+                    <p class="text-white">
+                        Parents know that every day is a new adventure. We try our best to
+                        maintain a structured routine to create a sense of safety and
+                        reduce power struggles. A detailed view of the typical daily
+                        schedule is below
+                    </p>
+                </div>
+                <div class="inline-block md:hidden p-6 bg-[#F89283] w-full right-0 rounded-md bottom-1/3">
+                    <p class="text-white">
+                        Parents know that every day is a new adventure. We try our best to
+                        maintain a structured routine to create a sense of safety and
+                        reduce power struggles. A detailed view of the typical daily
+                        schedule is below
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section data-aos="zoom-in-down" class="timeline overflow-hidden pt-10 my-14">
+            <div class="max-w-6xl mx-auto relative">
+                <!-- الخط الأفقي المتقطع -->
+                <div class="absolute top-8 left-52 right-0 border-t-2 border-dashed border-pink-300"></div>
+
+                <div class="flex justify-between relative">
+                    <div class="flex flex-col items-center justify-start relative -top-10 left-5">
+                        <img src="../assets/images/Group 266.png" class="w-[146px] h-[136px]" alt="" />
+                        <img src="../assets/images/Want to see full daily schedule for your child_.svg"
+                            class="w-[258px] h-[150px]" alt="" />
+                    </div>
+                    <!-- عنصر -->
+                    <div class="flex flex-col items-center w-1/4">
+                        <!-- الوقت + العنوان -->
+                        <div class="flex flex-col items-start relative bottom-2">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded text-sm font-bold">8:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Greeting time
+                            </div>
+                        </div>
+                        <!-- الخط العمودي -->
+                        <div class="border-l-2 border-dashed border-pink-300 h-28 relative right-10"></div>
+                        <!-- المربع -->
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center">
+                            Children are greeted warmly and ease into the day with quiet
+                            play activities in centers and soft music.
+                        </div>
+                    </div>
+
+                    <!-- عنصر ثاني -->
+                    <div class="flex flex-col items-center w-1/4">
+                        <div class="flex flex-col items-start relative bottom-2">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded shadow text-sm font-bold">9:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Morning Circle Time
+                            </div>
+                        </div>
+                        <div class="border-l-2 border-dashed border-pink-300 h-28 relative right-16"></div>
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center">
+                            Group gathering with songs, calendar, weather and dual-language
+                            greetings to introduce the day’s theme and activities.
+                        </div>
+                    </div>
+                    <!-- ثالث -->
+                    <div class="flex flex-col items-center w-1/4">
+                        <div class="flex flex-col items-start relative left-16 bottom-2">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded shadow text-sm font-bold">9:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Morning Snack Time
+                            </div>
+                        </div>
+                        <div class="border-l-2 border-dashed border-pink-300 h-28 relative right-0"></div>
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center relative -right-16">
+                            A healthy snack served family style to teach independence and
+                            social skills.
+                        </div>
+                        <div class="border-l-2 border-dashed border-pink-300 h-52"></div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute top-8 left-28 right-0 border-t-2 border-dashed border-pink-300"></div>
+
+                    <div class="flex justify-between relative">
+                        <!-- عنصر -->
+                        <div class="flex flex-col items-center w-1/3">
+                            <!-- الوقت + العنوان -->
+                            <div class="flex flex-col items-center mt-3">
+                                <a href="schedule.html" class="bg-[#F89283] text-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Click to see full schedule
+                                </a>
+                            </div>
+                        </div>
+                        <!-- عنصر ثاني -->
+                        <div class="flex flex-col items-center w-1/3">
+                            <div class="flex flex-col items-start relative bottom-2">
+                                <div class="flex items-center">
+                                    <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg"
+                                        alt="" />
+                                    <span class="rounded text-sm font-bold">9:00 AM</span>
+                                </div>
+                                <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Morning Circle Time
+                                </div>
+                            </div>
+                            <div class="border-l-2 border-dashed border-pink-300 h-28 relative right-16"></div>
+                            <div
+                                class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center">
+                                Group gathering with songs, calendar, weather and
+                                dual-language greetings to introduce the day’s theme and
+                                activities.
+                            </div>
+                        </div>
+                        <!-- ثالث -->
+                        <div class="flex flex-col items-center w-1/3 relative -right-18">
+                            <div class="flex flex-col items-start relative bottom-2">
+                                <div class="flex items-center">
+                                    <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg"
+                                        alt="" />
+                                    <span class="rounded text-sm font-bold">9:00 AM</span>
+                                </div>
+                                <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Classroom activity based on weekly theme
+                                </div>
+                            </div>
+                            <div class="border-l-2 border-dashed border-pink-300 h-28 relative right-6"></div>
+                            <div
+                                class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center">
+                                A healthy snack served family style to teach independence and
+                                social skills.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section data-aos="zoom-in-down" class="mobileTimeline my-14">
+            <div class="max-w-6xl mx-auto relative overflow-hidden pt-8">
+                <div class="absolute top-5 bottom-0 right-1/2 border-l-2 border-dashed border-pink-300"></div>
+
+                <div class="flex flex-col justify-center items-center relative">
+                     <div class="flex flex-col items-center justify-start mb-5 relative bottom-12">
+                        <img src="../assets/images/Group 266.png" class="w-[150px] h-[140px]" alt="" />
+                    </div>
+                    <!-- عنصر -->
+                    <div class="flex flex-col items-center w-1/4 my-5">
+                        <!-- الوقت + العنوان -->
+                        <div class="flex flex-col items-start relative bottom-2">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded text-sm font-bold">8:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Greeting time
+                            </div>
+                        </div>
+                        <!-- المربع -->
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center my-10">
+                            Children are greeted warmly and ease into the day with quiet
+                            play activities in centers and soft music.
+                        </div>
+                    </div>
+
+                    <!-- عنصر ثاني -->
+                    <div class="flex flex-col items-center w-1/4 my-5">
+                        <div class="flex flex-col items-start relative bottom-2">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded shadow text-sm font-bold">9:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Morning Circle Time
+                            </div>
+                        </div>
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center my-10">
+                            Group gathering with songs, calendar, weather and dual-language
+                            greetings to introduce the day’s theme and activities.
+                        </div>
+                    </div>
+                    <!-- ثالث -->
+                    <div class="flex flex-col items-center w-1/4 my-5">
+                        <div class="flex flex-col items-start">
+                            <div class="flex items-center gap-1">
+                                <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg" alt="" />
+                                <span class="rounded shadow text-sm font-bold">9:00 AM</span>
+                            </div>
+                            <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                Morning Snack Time
+                            </div>
+                        </div>
+                        <div
+                            class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center my-10">
+                            A healthy snack served family style to teach independence and
+                            social skills.
+                        </div>
+                        <div class="border-l-2 border-dashed border-pink-300 h-4"></div>
+                    </div>
+                </div>
+                <div class="relative">
+
+                    <div class="flex flex-col-reverse items-center relative">
+                         <div class="flex flex-col items-center w-1/3 my-5">
+                            <!-- الوقت + العنوان -->
+                            <div class="flex flex-col items-center mt-3">
+                                <a href="" class="bg-[#F89283] text-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Click to see full schedule
+                                </a>
+                            </div>
+                        </div>
+                        <!-- عنصر ثاني -->
+                        <div class="flex flex-col items-center w-1/3 my-5">
+                            <div class="flex flex-col items-start relative bottom-2">
+                                <div class="flex items-center">
+                                    <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg"
+                                        alt="" />
+                                    <span class="rounded text-sm font-bold">9:00 AM</span>
+                                </div>
+                                <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Morning Circle Time
+                                </div>
+                            </div>
+                            <div
+                                class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center my-10">
+                                Group gathering with songs, calendar, weather and
+                                dual-language greetings to introduce the day’s theme and
+                                activities.
+                            </div>
+                        </div>
+                        <!-- ثالث -->
+                        <div class="flex flex-col items-center w-1/3 my-5">
+                            <div class="flex flex-col items-start relative bottom-2">
+                                <div class="flex items-center">
+                                    <img src="../assets/images/vecteezy_transparent-hour-icon-png_16326816 1.svg"
+                                        alt="" />
+                                    <span class="rounded text-sm font-bold">9:00 AM</span>
+                                </div>
+                                <div class="bg-white px-3 py-1 rounded mt-1 shadow text-sm font-medium">
+                                    Classroom activity based on weekly theme
+                                </div>
+                            </div>
+                            <div
+                                class="border-2 w-[238px] h-[123px] bg-[#FFE5E1] border-dashed border-[#F89283] rounded-md p-4 text-sm text-center my-10">
+                                A healthy snack served family style to teach independence and
+                                social skills.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="schedule container mx-auto mt-16 mb-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">
+                REAL QUOTES FRO PARENTS
+            </p>
+            <h2 class="text-4xl text-center mt-3 font-semibold">
+                Parent Testimonials
+            </h2>
+            <div data-aos="zoom-in-down" class="swiper my-10">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide shadow">
+                        <div class="content-wrapper">
+                            <div class="content">
+                                <div class="textContent p-7">
+                                    <div class="flex justify-start w-full">
+                                        <img src="../assets/images/Group 73.svg" />
+                                    </div>
+                                    <p class="text-[#3A3A3A] mt-4 text-start">
+                                        Sanedy helped me manage my kids' health records
+                                        effortlessly. The reminders for vaccinations and doctor
+                                        appointments were lifesaving!
+                                    </p>
+                                </div>
+                                <div class="user bg-[#b5d8ae5d] w-full py-2 px-4 flex justify-start items-center gap-3">
+                                    <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                                    <div class="userInfo flex flex-col items-start">
+                                        <p class="font-bold text-sm">Amal A.</p>
+                                        <p class="text-sm text-[#807370]">Mother of Two</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide shadow">
+                        <div class="content-wrapper">
+                            <div class="content">
+                                <div class="textContent p-7">
+                                    <div class="flex justify-start w-full">
+                                        <img src="../assets/images/Group 73.svg" />
+                                    </div>
+                                    <p class="text-[#3A3A3A] mt-4 text-start">
+                                        Sanedy helped me manage my kids' health records
+                                        effortlessly. The reminders for vaccinations and doctor
+                                        appointments were lifesaving!
+                                    </p>
+                                </div>
+                                <div class="user bg-[#b5d8ae5d] w-full py-2 px-4 flex justify-start items-center gap-3">
+                                    <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                                    <div class="userInfo flex flex-col items-start">
+                                        <p class="font-bold text-sm">Amal A.</p>
+                                        <p class="text-sm text-[#807370]">Mother of Two</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide shadow">
+                        <div class="content-wrapper">
+                            <div class="content">
+                                <div class="textContent p-7">
+                                    <div class="flex justify-start w-full">
+                                        <img src="../assets/images/Group 73.svg" />
+                                    </div>
+                                    <p class="text-[#3A3A3A] mt-4 text-start">
+                                        Sanedy helped me manage my kids' health records
+                                        effortlessly. The reminders for vaccinations and doctor
+                                        appointments were lifesaving!
+                                    </p>
+                                </div>
+                                <div class="user bg-[#b5d8ae5d] w-full py-2 px-4 flex justify-start items-center gap-3">
+                                    <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                                    <div class="userInfo flex flex-col items-start">
+                                        <p class="font-bold text-sm">Amal A.</p>
+                                        <p class="text-sm text-[#807370]">Mother of Two</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide shadow">
+                        <div class="content-wrapper">
+                            <div class="content">
+                                <div class="textContent p-7">
+                                    <div class="flex justify-start w-full">
+                                        <img src="../assets/images/Group 73.svg" />
+                                    </div>
+                                    <p class="text-[#3A3A3A] mt-4 text-start">
+                                        Sanedy helped me manage my kids' health records
+                                        effortlessly. The reminders for vaccinations and doctor
+                                        appointments were lifesaving!
+                                    </p>
+                                </div>
+                                <div class="user bg-[#b5d8ae5d] w-full py-2 px-4 flex justify-start items-center gap-3">
+                                    <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                                    <div class="userInfo flex flex-col items-start">
+                                        <p class="font-bold text-sm">Amal A.</p>
+                                        <p class="text-sm text-[#807370]">Mother of Two</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide shadow">
+                        <div class="content-wrapper">
+                            <div class="content">
+                                <div class="textContent p-7">
+                                    <div class="flex justify-start w-full">
+                                        <img src="../assets/images/Group 73.svg" />
+                                    </div>
+                                    <p class="text-[#3A3A3A] mt-4 text-start">
+                                        Sanedy helped me manage my kids' health records
+                                        effortlessly. The reminders for vaccinations and doctor
+                                        appointments were lifesaving!
+                                    </p>
+                                </div>
+                                <div class="user bg-[#b5d8ae5d] w-full py-2 px-4 flex justify-start items-center gap-3">
+                                    <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                                    <div class="userInfo flex flex-col items-start">
+                                        <p class="font-bold text-sm">Amal A.</p>
+                                        <p class="text-sm text-[#807370]">Mother of Two</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- If we need pagination -->
+                <!-- If we need navigation buttons -->
+                <div class="swiper-nav-wrapper py-2">
+                    <!-- <div class="swiper-button-prev"></div> -->
+                    <div class="swiper-pagination"></div>
+                    <!-- <div class="swiper-button-next"></div> -->
+                </div>
+            </div>
+        </section>
+        <section class="team container mx-auto mt-16 mb-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">
+                CARING HANDS, BIG HEARTS
+            </p>
+            <h2 class="text-4xl text-center mt-3 mb-5 font-semibold">
+                Meet Our Team
+            </h2>
+            <p class="text-center">
+                At Sanedy Childcare, our team is made up of warm, dedicated
+                professionals who care deeply about your child’s growth, safety, and
+                happiness. Each member brings experience, compassion, and a joyful
+                spirit to every day of learning and play.
+            </p>
+            <div class="cards grid sm:grid-cols-2 md:grid-cols-4 grid-cols-1 gap-5 mb-20 mt-10">
+                <div data-aos="zoom-in-down" class="group card relative my-10 md:my-0">
+                    <img src="../assets/images/Rectangle 18.png" class="rounded-md w-full" alt="" />
+                    <div
+                        class="absolute text-center transition-all group-hover:-translate-y-7 bg-white py-5 left-5 right-5 -bottom-10 shadow rounded">
+                        <h2 class="text-lg font-bold mb-2">Ms. Layla</h2>
+                        <p>Lead Preschool Teacher</p>
+                    </div>
+                </div>
+                <div data-aos="zoom-in-down" class="group card relative my-10 md:my-0">
+                    <img src="../assets/images/Rectangle 18.png" class="rounded-md" alt="" />
+                    <div
+                        class="absolute text-center transition-all group-hover:-translate-y-7 bg-white py-5 left-5 right-5 -bottom-10 shadow rounded">
+                        <h2 class="text-lg font-bold mb-2">Mr. Kareem</h2>
+                        <p>Physical Activities Coach</p>
+                    </div>
+                </div>
+                <div data-aos="zoom-in-down" class="group card relative my-10 md:my-0">
+                    <img src="../assets/images/Rectangle 18.png" class="rounded-md" alt="" />
+                    <div
+                        class="absolute text-center transition-all group-hover:-translate-y-7 bg-white py-5 left-5 right-5 -bottom-10 shadow rounded">
+                        <h2 class="text-lg font-bold mb-2">Ms. Noor</h2>
+                        <p>Bilingual Support Teacher</p>
+                    </div>
+                </div>
+                <div data-aos="zoom-in-down" class="group card relative my-10 md:my-0">
+                    <img src="../assets/images/Rectangle 18.png" class="rounded-md" alt="" />
+                    <div
+                        class="absolute text-center transition-all group-hover:-translate-y-7 bg-white py-5 left-5 right-5 -bottom-10 shadow rounded">
+                        <h2 class="text-lg font-bold mb-2">Mr. Omar</h2>
+                        <p>Creative Activities Facilitator</p>
+                    </div>
+                </div>
+            </div>
+            <a href="" class="bg-[#F89283] text-white px-4 py-2 rounded-md shadow block text-center w-fit mx-auto">See
+                all team members</a>
+        </section>
+        <section class="blog container mx-auto mt-16 mb-14">
+            <p class="text-[#F89283] text-xl text-center font-semibold">
+                FRO OUR CLASSROOM TO YOUR HOME
+            </p>
+            <h2 class="text-4xl text-center mt-3 mb-5 font-semibold">Blog</h2>
+
+            <div class="blogCards grid sm:grid-cols-2 md:grid-cols-3 grid-cols-1 gap-5 mb-14 mt-10">
+                <div data-aos="zoom-in-down" class="group card p-4 rounded bg-white h-fit">
+                    <img src="../assets/images/Rectangle 34.png"
+                        class="rounded w-full h-1/3 transition-all group-hover:scale-105" alt="" />
+                    <div class="detailsCard mt-3">
+                        <div class="flex justify-between items-start gap-3">
+                            <h3 class="text-lg font-bold">
+                                Encouraging Independent Play at Home
+                            </h3>
+                            <a href="blogDetails.html" class="w-9 h-9 rounded-full flex justify-center items-center bg-[#F6F5F5]"><img
+                                    src="../assets/images/Vector.svg" alt="" /></a>
+                        </div>
+                        <p class="text-ms my-3">
+                            Learn how to create a calm and creative play space that boosts
+                            your child’s imagination and self-confidence.
+                        </p>
+                        <div class="user w-full flex justify-start items-center gap-3">
+                            <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                            <div class="userInfo flex flex-col items-start">
+                                <p class="font-bold text-sm">Amal A.</p>
+                                <p class="text-sm text-[#807370]">Mother of Two</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="zoom-in-down" class="group card p-4 rounded bg-white h-fit">
+                    <img src="../assets/images/Rectangle 34 (1).png"
+                        class="rounded w-full h-1/3 transition-all group-hover:scale-105" alt="" />
+                    <div class="detailsCard mt-3">
+                        <div class="flex justify-between items-start gap-3">
+                            <h3 class="text-lg font-bold">
+                                Encouraging Independent Play at Home
+                            </h3>
+                            <a href="blogDetails.html" class="w-9 h-9 rounded-full flex justify-center items-center bg-[#F6F5F5]"><img
+                                    src="../assets/images/Vector.svg" alt="" /></a>
+                        </div>
+                        <p class="text-ms my-3">
+                            Learn how to create a calm and creative play space that boosts
+                            your child’s imagination and self-confidence.
+                        </p>
+                        <div class="user w-full flex justify-start items-center gap-3">
+                            <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                            <div class="userInfo flex flex-col items-start">
+                                <p class="font-bold text-sm">Amal A.</p>
+                                <p class="text-sm text-[#807370]">Mother of Two</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="zoom-in-down" class="group card p-4 rounded bg-white h-fit">
+                    <img src="../assets/images/Rectangle 34 (2).png"
+                        class="rounded w-full h-1/3 transition-all group-hover:scale-105" alt="" />
+                    <div class="detailsCard mt-3">
+                        <div class="flex justify-between items-start gap-3">
+                            <h3 class="text-lg font-bold">
+                                Encouraging Independent Play at Home
+                            </h3>
+                            <a href="blogDetails.html" class="w-9 h-9 rounded-full flex justify-center items-center bg-[#F6F5F5]"><img
+                                    src="../assets/images/Vector.svg" alt="" /></a>
+                        </div>
+                        <p class="text-ms my-3">
+                            Learn how to create a calm and creative play space that boosts
+                            your child’s imagination and self-confidence.
+                        </p>
+                        <div class="user w-full flex justify-start items-center gap-3">
+                            <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                            <div class="userInfo flex flex-col items-start">
+                                <p class="font-bold text-sm">Amal A.</p>
+                                <p class="text-sm text-[#807370]">Mother of Two</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="blog.html" class="bg-[#F89283] text-white px-4 py-2 rounded-md shadow block text-center w-fit mx-auto">Visit
+                Our Blog</a>
+        </section>
+        <section class="faq grid grid-cols-1 md:grid-cols-[40%_60%] container mx-auto gap-5 my-20">
+            <div data-aos="zoom-down" class="left">
+                <span class="text-[#F89283] text-xl font-bold text-center md:text-start block">FAQs</span>
+                <h2 class="text-4xl mt-3 text-[#3A3A3A] font-semibold text-center md:text-start">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-lg mt-4 text-center md:text-start">
+                    Clear answers to help you make the best choice for your child’s
+                    care.
+                </p>
+                <img src="../assets/images/9088d72b-b28a-4c94-989b-1d59377b45f5-removebg-preview 1.png" class="my-5 md:mx-0 mx-auto "
+                    alt="" />
+                <a href="faq.html" class="bg-[#F89283] text-white px-10 py-2 rounded-md shadow block text-center w-fit hidden md:inline-block">See all
+                    questions</a>
+            </div>
+            <div data-aos="zoom-in-down" class="right">
+                <div class="faq-section">
+                    <div class="faq-item" data-id="q1">
+                        <div class="faq-question">1. What are your hours of operation?</div>
+                        <div class="faq-answer">
+                            We offer a 30-day return window with full refund, no questions
+                            asked.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q2">
+                        <div class="faq-question">2. Are there cameras in the school and who are they accessible to?
+                        </div>
+                        <div class="faq-answer">
+                            Standard shipping takes 5–7 business days. Express options are
+                            available.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question">3. Are meals and snacks provided or do I need to pack my own?</div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question">4. Is potty training a requirement for enrollment?</div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question">5. What is the student:teacher ratio in the classroom?</div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question">6. What are the tuition rates and fees?</div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question">7. Do you offer sibling discounts?</div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-id="q3">
+                        <div class="faq-question flex justify-start items-start gap-2"><span>8.</span> <span>What does parent to teacher communication look like?How often do
+                            teachers communicate with parents? </span></div>
+                        <div class="faq-answer">
+                            Yes, we ship worldwide! Rates and times vary by region.
+                        </div>
+                    </div>
+                </div>
+            <div class="flex justify-center items-center mt-5">
+                <a href="" class="bg-[#F89283] text-white px-20 py-2 rounded-md shadow text-center w-fit inline-block md:hidden">See all questions</a>
+
+            </div>
+            </div>
+        </section>
+        <section class="start h-[453px] md:h-[393px] relative"
+            style="background-image: url('../assets/images/Rectangle\ 35.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div
+                class="layout absolute top-0 bottom-0 left-0 right-0 bg-gradient-to-r from-[#ff533871] to-[#ffffff69] text-center h-full">
+                <div class="container mx-auto  flex justify-end w-full items-center h-full">
+                    <div class="bg-white p-8 rounded-md shadow-lg w-[589px]">
+                        <h2 class="text-3xl font-bold mb-4 text-start">Ready to Give Your Child a Nurturing Start?</h2>
+                        <p class="text-lg mb-6 text-start font-light">Join our warm, bilingual community where your
+                            child will grow with confidence, creativity, and care. Let’s take the first step together.
+                        </p>
+                        <div class="flex justify-end items-center gap-4">
+                            <a href="contactUs.html" class="bg-[#3A3A3A] text-[#fff] px-6 py-3 rounded-md shadow">Contact Us</a>
+                            <a href="scheduleTour.html" class="bg-[#F89283] text-white px-6 py-3 rounded-md shadow">Schedule a Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    <!-- <footer class="bg-[#ffffffab] text-gray-700  pt-10">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-6">
+
+                <div>
+                    <img src="../assets/images/Group 6.svg" alt="">
+                    <p class="text-sm leading-relaxed border-t py-4 mt-4 border-[#AB9D9A]">
+                        Sanedy Childcare is a nurturing and inclusive environment for your child's early development. We
+                        offer a range of programs and activities designed to foster learning, creativity, and growth.
+                    </p>
+                </div>
+
+                <div>
+                    <nav class="space-y-2 text-sm">
+                        <a href="index.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Home</a>
+                        <a href="aboutUs.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">About Us</a>
+                        <a href="programsPage.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Programs</a>
+                        <a href="schedule.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Schedule</a>
+                       
+                    </nav>
+                </div>
+                <div>
+                    <nav class="space-y-2 text-sm">
+                         <a href="blog.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Blog</a>
+                        <a href="calender.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Calendar</a>
+                        <a href="careers.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Careers</a>
+                        <a href="contactUs.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Contact</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <ul class="text-sm space-y-2">
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-icon lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> [School location]</li>
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-icon lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>[Phone number]</li>
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90]  flex justify-start items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-icon lucide-mail"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> <a href="mailto:info@sanedychildcare.com"> info@sanedychildcare.com</a></li>
+                    </ul>
+                    <div class="mt-8">
+                        <p class="text-lg mb-2">Connect with us:</p>
+                        <div class="flex space-x-4 text-xl">
+                            <a href="#" class="hover:text-blue-600"><img src="../assets/images/Facebook.svg" alt=""></a>
+                            <a href="#" class="hover:text-pink-500"><img src="../assets//images/linkedin-square-icon.svg" alt=""></a>
+                            <a href="#" class="hover:text-blue-700"><img src="../assets/images/ig-instagram-icon 1.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="mt-10 bg-[#3A3A3A] px-6 border-t py-2">
+                <div class="container mx-auto flex flex-col md:flex-row items-center justify-between text-sm text-white">
+
+                <div class="space-x-4 mb-4 md:mb-0">
+                    <a href="#" class="text-[#95CBFF]">Privacy Policy</a>
+                    <a href="#" class="text-[#95CBFF]">Terms of Use</a>
+                </div>
+                <p>&copy; 2025 Sanedy Childcare. All rights reserved.</p>
+                <div></div>
+            </div>
+            </div>
+        </footer> -->
+ <footer class="bg-[#ffffffab] text-gray-700  pt-10">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-6">
+
+                <!-- وصف Sanedy -->
+                <div class="flex flex-col items-center md:items-start">
+                    <img src="../assets/images/Group 6.svg" alt="">
+                    <p class="text-sm leading-relaxed border-0 border-transparent md:border-t py-4 mt-4 md:border-[#AB9D9A] text-center md:text-start">
+                        Sanedy Childcare is a nurturing and inclusive environment for your child's early development. We
+                        offer a range of programs and activities designed to foster learning, creativity, and growth.
+                    </p>
+                </div>
+
+                <!-- روابط التنقل -->
+                 <div class="flex  items-center justify-between md:items-start md:flex-row md:gap-8">
+                <div>
+                    <nav class="space-y-2 text-sm">
+                        <a href="index.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Home</a>
+                        <a href="aboutUs.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">About Us</a>
+                        <a href="programsPage.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Programs</a>
+                        <a href="schedule.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Schedule</a>
+                       
+                    </nav>
+                </div>
+                <div>
+                    <nav class="space-y-2 text-sm">
+                         <a href="blog.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Blog</a>
+                        <a href="calender.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Calendar</a>
+                        <a href="careers.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Careers</a>
+                        <a href="contactUs.html" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Contact</a>
+                    </nav>
+                </div>
+            </div>
+                <!-- معلومات التواصل -->
+                <div class="mx-auto md:mx-0">
+                    <ul class="text-sm space-y-2 flex flex-col items-center md:items-start">
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-icon lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> [School location]</li>
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone-icon lucide-phone"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>[Phone number]</li>
+                        <li class="text-lg hover:font-bold transition-all hover:text-[#9ACA90]  flex justify-start items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail-icon lucide-mail"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> <a href="mailto:info@sanedychildcare.com"> info@sanedychildcare.com</a></li>
+                    </ul>
+                    <div class="mt-8">
+                        <p class="text-lg mb-2">Connect with us:</p>
+                        <div class="flex space-x-4 text-xl">
+                            <a href="#" class="hover:text-blue-600"><img src="../assets/images/Facebook.svg" alt=""></a>
+                            <a href="#" class="hover:text-pink-500"><img src="../assets//images/linkedin-square-icon.svg" alt=""></a>
+                            <a href="#" class="hover:text-blue-700"><img src="../assets/images/ig-instagram-icon 1.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الخط السفلي -->
+            <div
+                class="mt-10 bg-[#3A3A3A] px-6 border-t py-2">
+                <div class="container mx-auto flex flex-col md:flex-row items-center justify-between text-sm text-white">
+
+                <div class="space-x-4 mb-4 md:mb-0">
+                    <a href="#" class="text-[#95CBFF]">Privacy Policy</a>
+                    <a href="#" class="text-[#95CBFF]">Terms of Use</a>
+                </div>
+                <p>&copy; 2025 Sanedy Childcare. All rights reserved.</p>
+                <div></div>
+            </div>
+            </div>
+        </footer>
+        <script src="../assets/js/jquery-3.6.0.min.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+        integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</body>
+
+</html>

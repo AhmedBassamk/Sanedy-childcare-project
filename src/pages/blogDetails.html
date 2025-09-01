@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sandy childcare</title>
+    <link rel="stylesheet" href="../output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css"
+        integrity="sha512-pmAAV1X4Nh5jA9m+jcvwJXFQvCBi3T17aZ1KWkqXr7g/O2YMvO8rfaa5ETWDuBvRq6fbDjlw4jHL44jNTScaKg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hamburgers/1.1.3/hamburgers.min.css" />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-[#FFF5F3]">
+  <header class="bg-[#ffffffaf] fixed top-0 left-0 right-0 z-50 py-3 transition-all duration-500 ease-in-out">
+        <div class="container mx-auto flex justify-between items-center gap-5">
+            <a href="index.html" class="logo">
+                <img src="../assets/images/Group 6.svg" alt="logo" />
+            </a>
+            <div class="links hidden md:flex justify-between items-center gap-5">
+                <a href="index.html">Home</a>
+                <a href="aboutUs.html">About Us</a>
+                <button class="group flex justify-between items-center gap-2 relative">
+                    Programs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-chevron-down-icon lucide-chevron-down">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                    <div
+                        class="dropdown absolute top-10 left-0 flex flex-col items-start gap-5 bg-white p-4 rounded-lg shadow-lg w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out">
+                        <a href="" class="hover:text-blue-600 transition-colors">Toddlers</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Preschool</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Pre-K</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">After School Care</a>
+                    </div>
+                </button>
+                <a href="schedule.html">Schedule</a>
+                <a href="blog.html">Blog</a>
+                <a href="calender.html">Calendar</a>
+                <a href="careers.html">Careers</a>
+                <a href="contactUs.html">Contact</a>
+                <a href="scheduleTour.html" class="scedu bg-[#F89283] text-white px-4 py-2 rounded-md shadow">Schedule a Tour</a>
+            </div>
+            <div class="flex justify-end items-center md:hidden gap-5">
+                <a href="" class="scedu bg-[#F89283] text-white px-2 md:px-4 py-2 rounded-md shadow text-xs md:text-base">Schedule a Tour</a>
+                <button class="hamburger hamburger--slider menu" type="button">
+                    <span class="hamburger-box">
+                        <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+            </div>
+            <div data-target="menu"
+                class="hidden fixed right-0 top-[84px] bottom-0 bg-white md:hidden flex-col justify-start gap-1 w-1/2 md:w-1/3">
+                <a href="index.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Home</a>
+                <a href="aboutUs.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">About
+                    Us</a>
+                <button
+                    class="group text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black flex justify-between items-center gap-2 relative">
+                    Programs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-chevron-down-icon lucide-chevron-down">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                    <div
+                        class="dropdown absolute top-10 left-0 flex flex-col items-start gap-5 bg-white p-4 rounded-lg shadow-lg w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out">
+                        <a href="" class="hover:text-blue-600 transition-colors">Toddlers</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Preschool</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">Pre-K</a>
+                        <a href="" class="hover:text-blue-600 transition-colors">After School Care</a>
+                    </div>
+                </button>
+                <a href="schedule.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Schedule</a>
+                <a href="blog.html" class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Blog</a>
+                <a href="calender.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Calendar</a>
+                <a href="careers.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Careers</a>
+                <a href="contactUs.html"
+                    class="text-[#F89283] py-4 px-3 transition-all hover:bg-[#F89283] hover:text-black">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="container mx-auto mt-28 mb-14">
+            <a href="" class="flex justify-start items-center gap-2">
+                <img src="../assets/images/arrow-right-direction-green-icon 2.png" alt="">
+                Back to blog
+            </a>
+            <div data-aos="zoom-in" class="headDetails mt-14 md:px-18">
+                <h1 class="text-center text-5xl font-bold">Encouraging Independent Play at Home</h1>
+                <p class="text-center text-lg my-5">Independent play is more than just a way to keep your child
+                    busy—it’s a vital part of their emotional and cognitive development. When children engage in solo
+                    play, they explore their creativity, build problem-solving skills, and develop confidence. Whether
+                    your child is a toddler or a preschooler, there are easy ways to foster independent play right at
+                    home.</p>
+            </div>
+            <img src="../assets/images/Rectangle 40.png" data-aos="zoom-down" class="w-full rounded-md" alt="">
+            <div data-aos="zoom-in-down" class="bodyDetails mt-10 md:px-18">
+                <div class="flex justify-between items-center gap-2">
+                    <div class="user py-2  flex justify-start items-center gap-3">
+                        <img src="../assets/images/Ellipse 2.png" class="w-9 h-9 rounded-full" alt="" />
+                        <div class="userInfo flex flex-col items-start">
+                            <p class="font-bold text-sm">Amal A.</p>
+                            <p class="text-sm text-[#807370]">Mother of Two</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-end items-center gap-2">
+                        <img src="../assets/images/calendar_10513031 1.png" alt="">
+                        Thu 31,July
+                    </div>
+                </div>
+                <h2 class="text-3xl font-bold mt-10 mb-4">Why Independent Play Matters</h2>
+                <p class="font-light text-lg mb-2">Independent play helps children:</p>
+                <ul class="ms-8">
+                    <li class="list-disc font-light my-2">Build confidence in their abilities.</li>
+                    <li class="list-disc font-light my-2">Develop focus and attention span.</li>
+                    <li class="list-disc font-light my-2">Strengthen creativity through imagination-led activities.</li>
+                    <li class="list-disc font-light my-2">Practice decision-making, choosing how and what to play with.</li>
+                    <li class="list-disc font-light my-2">Gain a sense of control, which can be comforting and empowering.</li>
+                </ul>
+                <h2 class="text-3xl font-bold mt-10 mb-4">Tips to Encourage Independent Play</h2>
+                <ul class="ms-8">
+                    <li class="list-decimal font-light my-2">Create a Safe, Child-Friendly Space <br> Design a space that’s free of hazards and filled with age-appropriate toys. This gives your child the freedom to explore without needing constant supervision.</li>
+                    <li class="list-decimal font-light my-2">Choose Open-Ended Toys <br> Blocks, dolls, play kitchens, animal figurines, and art supplies are great tools that inspire imagination. Avoid overly electronic toys that do all the work for them.</li>
+                    <li class="list-decimal font-light my-2">Set a Routine <br> Introduce a consistent time for independent play each day. This helps children understand that solo play is a normal and expected part of their day.</li>
+                    <li class="list-decimal font-light my-2">Start Small and Stay Nearby <br> Begin with 5–10 minutes of independent play while you stay close. Gradually increase the time as your child becomes more comfortable playing alone.</li>
+                    <li class="list-decimal font-light my-2">Resist the Urge to Interrupt <br> When your child is happily engaged, avoid jumping in. Let them lead their play. Praise them afterward to reinforce the behavior.</li>
+                    <li class="list-decimal font-light my-2">Rotate Toys Regularly <br> Refreshing what’s available can keep the play area exciting. You don’t need more toys—just change them out weekly to renew interest.</li>
+                    <li class="list-decimal font-light my-2">Model Solo Time <br> Let your child see you enjoying your own activities, like reading or drawing. It teaches them that spending time alone can be enjoyable.</li>
+                </ul>
+                 <h2 class="text-3xl font-bold mt-10 mb-4">Final Thoughts</h2>
+                <p class="font-light text-lg mb-2">Independent play isn’t about isolating your child—it’s about empowering them. With a little preparation and patience, you’ll not only give them the space to grow but also enjoy a few quiet moments yourself.</p>
+            </div>
+        </section>
+        <section class="start h-[453px] md:h-[393px] relative"
+            style="background-image: url('../assets/images/Rectangle\ 35.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div
+                class="layout absolute top-0 bottom-0 left-0 right-0 bg-gradient-to-r from-[#ff533871] to-[#ffffff69] text-center h-full">
+                <div class="container mx-auto  flex justify-end w-full items-center h-full">
+                    <div class="bg-white p-8 rounded-md shadow-lg w-[589px]">
+                        <h2 class="text-3xl font-bold mb-4 text-start">Ready to Give Your Child a Nurturing Start?</h2>
+                        <p class="text-lg mb-6 text-start font-light">Join our warm, bilingual community where your
+                            child will grow with confidence, creativity, and care. Let’s take the first step together.
+                        </p>
+                        <div class="flex justify-end items-center gap-4">
+                            <a href="contactUs.html" class="bg-[#3A3A3A] text-[#fff] px-6 py-3 rounded-md shadow">Contact Us</a>
+                            <a href="scheduleTour.html" class="bg-[#F89283] text-white px-6 py-3 rounded-md shadow">Schedule a Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-[#ffffffab] text-gray-700  pt-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-6">
+
+            <!-- وصف Sanedy -->
+            <div>
+                <img src="../assets/images/Group 6.svg" alt="">
+                <p class="text-sm leading-relaxed border-t py-4 mt-4 border-[#AB9D9A]">
+                    Sanedy Childcare is a nurturing and inclusive environment for your child's early development. We
+                    offer a range of programs and activities designed to foster learning, creativity, and growth.
+                </p>
+            </div>
+
+            <!-- روابط التنقل -->
+            <div>
+                <nav class="space-y-2 text-sm">
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Home</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">About Us</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Programs</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Schedule</a>
+
+                </nav>
+            </div>
+            <div>
+                <nav class="space-y-2 text-sm">
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Blog</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Calendar</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Careers</a>
+                    <a href="#" class="block text-lg hover:font-bold transition-all hover:text-[#9ACA90]">Contact</a>
+                </nav>
+            </div>
+
+            <!-- معلومات التواصل -->
+            <div>
+                <ul class="text-sm space-y-2">
+                    <li
+                        class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-map-pin-icon lucide-map-pin">
+                            <path
+                                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg> [School location]
+                    </li>
+                    <li
+                        class="text-lg hover:font-bold transition-all hover:text-[#9ACA90] flex justify-start items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-phone-icon lucide-phone">
+                            <path
+                                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                        </svg>[Phone number]
+                    </li>
+                    <li
+                        class="text-lg hover:font-bold transition-all hover:text-[#9ACA90]  flex justify-start items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-mail-icon lucide-mail">
+                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                        </svg> <a href="mailto:info@sanedychildcare.com"> info@sanedychildcare.com</a>
+                    </li>
+                </ul>
+                <div class="mt-8">
+                    <p class="text-lg mb-2">Connect with us:</p>
+                    <div class="flex space-x-4 text-xl">
+                        <a href="#" class="hover:text-blue-600"><img src="../assets/images/Facebook.svg" alt=""></a>
+                        <a href="#" class="hover:text-pink-500"><img src="../assets//images/linkedin-square-icon.svg"
+                                alt=""></a>
+                        <a href="#" class="hover:text-blue-700"><img src="../assets/images/ig-instagram-icon 1.svg"
+                                alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- الخط السفلي -->
+        <div class="mt-10 bg-[#3A3A3A] px-6 border-t py-2">
+            <div class="container mx-auto flex flex-col md:flex-row items-center justify-between text-sm text-white">
+
+                <div class="space-x-4 mb-4 md:mb-0">
+                    <a href="#" class="text-[#95CBFF]">Privacy Policy</a>
+                    <a href="#" class="text-[#95CBFF]">Terms of Use</a>
+                </div>
+                <p>&copy; 2025 Sanedy Childcare. All rights reserved.</p>
+                <div></div>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/js/jquery-3.6.0.min.js"></script>
+    <script src="../assets/js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+        integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+
+</html>
